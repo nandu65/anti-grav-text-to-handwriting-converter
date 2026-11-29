@@ -1,0 +1,831 @@
+{
+  "title": "Text to Handwriting Converter: Realistic Handwritten Notes | 10015 Tools",
+  "h1": "Text to Handwriting Converter",
+  "metaDesc": "Turn text, Word or PDF files into realistic handwriting for assignments, notes and letters. Notebook papers and 42 fonts, Hindi to Urdu. Free JPG or PDF.",
+  "allH2": [
+    "Comments",
+    "",
+    "",
+    "",
+    "",
+    ""
+  ],
+  "allH3": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+  ],
+  "canvases": [],
+  "fontFaces": [
+    {
+      "family": "Gloria Hallelujah",
+      "status": "loaded",
+      "weight": "400",
+      "style": "normal"
+    },
+    {
+      "family": "Gloria Hallelujah",
+      "status": "loaded",
+      "weight": "400",
+      "style": "normal"
+    },
+    {
+      "family": "Schoolbell",
+      "status": "loaded",
+      "weight": "400",
+      "style": "normal"
+    },
+    {
+      "family": "Indie Flower",
+      "status": "loaded",
+      "weight": "400",
+      "style": "normal"
+    },
+    {
+      "family": "Cedarville Cursive",
+      "status": "loaded",
+      "weight": "400",
+      "style": "normal"
+    },
+    {
+      "family": "Kalam",
+      "status": "loaded",
+      "weight": "400",
+      "style": "normal"
+    },
+    {
+      "family": "Playpen Sans Deva",
+      "status": "loaded",
+      "weight": "400",
+      "style": "normal"
+    },
+    {
+      "family": "Amita",
+      "status": "loaded",
+      "weight": "400",
+      "style": "normal"
+    },
+    {
+      "family": "Galada",
+      "status": "loaded",
+      "weight": "400",
+      "style": "normal"
+    },
+    {
+      "family": "Alkatra",
+      "status": "loaded",
+      "weight": "400",
+      "style": "normal"
+    },
+    {
+      "family": "Atma",
+      "status": "loaded",
+      "weight": "400",
+      "style": "normal"
+    },
+    {
+      "family": "Playpen Sans Arabic",
+      "status": "loaded",
+      "weight": "400",
+      "style": "normal"
+    },
+    {
+      "family": "Noto Nastaliq Urdu",
+      "status": "loaded",
+      "weight": "400",
+      "style": "normal"
+    },
+    {
+      "family": "Gulzar",
+      "status": "loaded",
+      "weight": "400",
+      "style": "normal"
+    },
+    {
+      "family": "Lakki Reddy",
+      "status": "loaded",
+      "weight": "400",
+      "style": "normal"
+    },
+    {
+      "family": "Kavivanar",
+      "status": "loaded",
+      "weight": "400",
+      "style": "normal"
+    },
+    {
+      "family": "Farsan",
+      "status": "loaded",
+      "weight": "400",
+      "style": "normal"
+    },
+    {
+      "family": "Akaya Kanadaka",
+      "status": "loaded",
+      "weight": "400",
+      "style": "normal"
+    },
+    {
+      "family": "Chilanka",
+      "status": "loaded",
+      "weight": "400",
+      "style": "normal"
+    },
+    {
+      "family": "Nanum Pen Script",
+      "status": "loaded",
+      "weight": "400",
+      "style": "normal"
+    },
+    {
+      "family": "Klee One",
+      "status": "loaded",
+      "weight": "400",
+      "style": "normal"
+    },
+    {
+      "family": "Ma Shan Zheng",
+      "status": "loaded",
+      "weight": "400",
+      "style": "normal"
+    },
+    {
+      "family": "Itim",
+      "status": "loaded",
+      "weight": "400",
+      "style": "normal"
+    },
+    {
+      "family": "Caveat",
+      "status": "loaded",
+      "weight": "400",
+      "style": "normal"
+    },
+    {
+      "family": "Amatic SC",
+      "status": "loaded",
+      "weight": "400",
+      "style": "normal"
+    },
+    {
+      "family": "Homemade Apple",
+      "status": "loaded",
+      "weight": "400",
+      "style": "normal"
+    },
+    {
+      "family": "Mansalva",
+      "status": "loaded",
+      "weight": "400",
+      "style": "normal"
+    },
+    {
+      "family": "Mali",
+      "status": "loaded",
+      "weight": "400",
+      "style": "normal"
+    },
+    {
+      "family": "Satisfy",
+      "status": "loaded",
+      "weight": "400",
+      "style": "normal"
+    },
+    {
+      "family": "Crafty Girls",
+      "status": "loaded",
+      "weight": "400",
+      "style": "normal"
+    },
+    {
+      "family": "Dancing Script",
+      "status": "loaded",
+      "weight": "400",
+      "style": "normal"
+    },
+    {
+      "family": "Permanent Marker",
+      "status": "loaded",
+      "weight": "400",
+      "style": "normal"
+    },
+    {
+      "family": "Patrick Hand",
+      "status": "loaded",
+      "weight": "400",
+      "style": "normal"
+    },
+    {
+      "family": "Pangolin",
+      "status": "loaded",
+      "weight": "400",
+      "style": "normal"
+    },
+    {
+      "family": "Handlee",
+      "status": "loaded",
+      "weight": "400",
+      "style": "normal"
+    },
+    {
+      "family": "Pacifico",
+      "status": "loaded",
+      "weight": "400",
+      "style": "normal"
+    },
+    {
+      "family": "Comic Neue",
+      "status": "loaded",
+      "weight": "400",
+      "style": "normal"
+    },
+    {
+      "family": "Swanky and Moo Moo",
+      "status": "loaded",
+      "weight": "400",
+      "style": "normal"
+    },
+    {
+      "family": "Sunshiney",
+      "status": "loaded",
+      "weight": "400",
+      "style": "normal"
+    },
+    {
+      "family": "Meddon",
+      "status": "loaded",
+      "weight": "400",
+      "style": "normal"
+    },
+    {
+      "family": "Fondamento",
+      "status": "loaded",
+      "weight": "400",
+      "style": "normal"
+    },
+    {
+      "family": "Dawning of a New Day",
+      "status": "loaded",
+      "weight": "400",
+      "style": "normal"
+    },
+    {
+      "family": "boxicons",
+      "status": "loaded",
+      "weight": "400",
+      "style": "normal"
+    },
+    {
+      "family": "Space Grotesk",
+      "status": "unloaded",
+      "weight": "400 700",
+      "style": "normal"
+    },
+    {
+      "family": "Space Grotesk",
+      "status": "unloaded",
+      "weight": "400 700",
+      "style": "normal"
+    },
+    {
+      "family": "Space Grotesk",
+      "status": "loaded",
+      "weight": "400 700",
+      "style": "normal"
+    },
+    {
+      "family": "Manrope",
+      "status": "unloaded",
+      "weight": "300 700",
+      "style": "normal"
+    },
+    {
+      "family": "Manrope",
+      "status": "unloaded",
+      "weight": "300 700",
+      "style": "normal"
+    },
+    {
+      "family": "Manrope",
+      "status": "unloaded",
+      "weight": "300 700",
+      "style": "normal"
+    },
+    {
+      "family": "Manrope",
+      "status": "unloaded",
+      "weight": "300 700",
+      "style": "normal"
+    },
+    {
+      "family": "Manrope",
+      "status": "unloaded",
+      "weight": "300 700",
+      "style": "normal"
+    },
+    {
+      "family": "Manrope",
+      "status": "loaded",
+      "weight": "300 700",
+      "style": "normal"
+    },
+    {
+      "family": "Roboto Mono",
+      "status": "unloaded",
+      "weight": "400 700",
+      "style": "normal"
+    },
+    {
+      "family": "Roboto Mono",
+      "status": "unloaded",
+      "weight": "400 700",
+      "style": "normal"
+    }
+  ],
+  "labels": [
+    {
+      "for": "text",
+      "text": "Your text"
+    },
+    {
+      "for": "font",
+      "text": "Font Family"
+    },
+    {
+      "for": "size",
+      "text": "Size"
+    },
+    {
+      "for": "color",
+      "text": "Ink Color"
+    },
+    {
+      "for": "paper",
+      "text": "Paper Type"
+    }
+  ],
+  "controls": [
+    {
+      "tag": "input",
+      "type": null,
+      "id": "",
+      "name": "",
+      "className": "",
+      "placeholder": "Search Tools",
+      "value": "",
+      "text": "",
+      "ariaLabel": "Search Tools",
+      "options": null,
+      "min": "",
+      "max": "",
+      "step": "",
+      "visible": true
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "id": "search-clear-button",
+      "name": "",
+      "className": "clear-button",
+      "value": "",
+      "text": "",
+      "ariaLabel": "Clear search",
+      "options": null,
+      "visible": true
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "id": "sign-in-desktop",
+      "name": "",
+      "className": "sign-in-button",
+      "value": "",
+      "text": "Sign in",
+      "ariaLabel": "Sign In",
+      "options": null,
+      "visible": true
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "id": "",
+      "name": "",
+      "className": "sc-4a6a17a3-1 jRmill button tertiary",
+      "value": "",
+      "text": "Share",
+      "ariaLabel": "Share",
+      "options": null,
+      "visible": true
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "id": "",
+      "name": "",
+      "className": "sc-4a6a17a3-1 jRmill button tertiary",
+      "value": "",
+      "text": "",
+      "ariaLabel": "Add to Favs",
+      "options": null,
+      "visible": true
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "id": "",
+      "name": "",
+      "className": "sc-4a6a17a3-1 jRmill button tertiary",
+      "value": "",
+      "text": "",
+      "ariaLabel": "Bug Report",
+      "options": null,
+      "visible": true
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "id": "",
+      "name": "",
+      "className": "active",
+      "value": "",
+      "text": "Free Text",
+      "ariaLabel": null,
+      "options": null,
+      "visible": true
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "id": "",
+      "name": "",
+      "className": "",
+      "value": "",
+      "text": "Editor",
+      "ariaLabel": null,
+      "options": null,
+      "visible": true
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "id": "",
+      "name": "",
+      "className": "",
+      "value": "",
+      "text": "Upload",
+      "ariaLabel": null,
+      "options": null,
+      "visible": true
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "id": "",
+      "name": "",
+      "className": "reset-button",
+      "value": "",
+      "text": "Reset",
+      "ariaLabel": null,
+      "options": null,
+      "visible": true
+    },
+    {
+      "tag": "textarea",
+      "type": null,
+      "id": "text",
+      "name": "text",
+      "className": "sc-98f36acc-0 eduIID",
+      "placeholder": "Type or paste your text here",
+      "value": "",
+      "text": "",
+      "ariaLabel": null,
+      "options": null,
+      "visible": true
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "id": "",
+      "name": "",
+      "className": "section-head",
+      "value": "",
+      "text": "Style\nGloria Hallelujah, 16px, Dark Black, White Paper 1",
+      "ariaLabel": null,
+      "options": null,
+      "visible": true
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "id": "font",
+      "name": "",
+      "className": "",
+      "placeholder": "",
+      "value": "",
+      "text": "",
+      "ariaLabel": null,
+      "options": null,
+      "min": "",
+      "max": "",
+      "step": "",
+      "visible": true
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "id": "",
+      "name": "",
+      "className": "own-handwriting",
+      "value": "",
+      "text": "Your handwriting\nDraw it once",
+      "ariaLabel": null,
+      "options": null,
+      "visible": true
+    },
+    {
+      "tag": "select",
+      "type": null,
+      "id": "size",
+      "name": "size",
+      "className": "sc-8ef3bfe7-3 hIWpTV",
+      "value": "2",
+      "text": "12px\n14px\n16px\n18px\n20px\n24px",
+      "ariaLabel": null,
+      "options": [
+        {
+          "value": "0",
+          "text": "12px",
+          "selected": false
+        },
+        {
+          "value": "1",
+          "text": "14px",
+          "selected": false
+        },
+        {
+          "value": "2",
+          "text": "16px",
+          "selected": true
+        },
+        {
+          "value": "3",
+          "text": "18px",
+          "selected": false
+        },
+        {
+          "value": "4",
+          "text": "20px",
+          "selected": false
+        },
+        {
+          "value": "5",
+          "text": "24px",
+          "selected": false
+        }
+      ],
+      "visible": true
+    },
+    {
+      "tag": "input",
+      "type": null,
+      "id": "color",
+      "name": "",
+      "className": "css-1hac4vs-dummyInput",
+      "placeholder": "",
+      "value": "",
+      "text": "",
+      "ariaLabel": null,
+      "options": null,
+      "min": "",
+      "max": "",
+      "step": "",
+      "visible": true
+    },
+    {
+      "tag": "input",
+      "type": null,
+      "id": "paper",
+      "name": "",
+      "className": "css-1hac4vs-dummyInput",
+      "placeholder": "",
+      "value": "",
+      "text": "",
+      "ariaLabel": null,
+      "options": null,
+      "min": "",
+      "max": "",
+      "step": "",
+      "visible": true
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "id": "",
+      "name": "",
+      "className": "quality-switch on",
+      "value": "",
+      "text": "High quality export\nTwice the resolution, sharper on screen and in print",
+      "ariaLabel": null,
+      "options": null,
+      "visible": true
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "id": "",
+      "name": "",
+      "className": "section-head",
+      "value": "",
+      "text": "Page layout\nMargins, spacing, header, page numbers",
+      "ariaLabel": null,
+      "options": null,
+      "visible": true
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "id": "",
+      "name": "",
+      "className": "section-head",
+      "value": "",
+      "text": "Realism\nNatural",
+      "ariaLabel": null,
+      "options": null,
+      "visible": true
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "id": "",
+      "name": "",
+      "className": "fullscreen-button",
+      "value": "",
+      "text": "",
+      "ariaLabel": "View full screen",
+      "options": null,
+      "visible": true
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "id": "",
+      "name": "",
+      "className": "sc-8cb8ac48-0 geCFJw select-button primary disabled",
+      "value": "",
+      "text": "Export Handwriting\nDownload Image\nDownload PDF\nMake It Look Scanned",
+      "ariaLabel": null,
+      "options": null,
+      "visible": true
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "id": "",
+      "name": "",
+      "className": "",
+      "value": "",
+      "text": "Link to it",
+      "ariaLabel": null,
+      "options": null,
+      "visible": true
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "id": "",
+      "name": "",
+      "className": "",
+      "value": "",
+      "text": "cite it",
+      "ariaLabel": null,
+      "options": null,
+      "visible": true
+    },
+    {
+      "tag": "textarea",
+      "type": null,
+      "id": "comment",
+      "name": "comment",
+      "className": "",
+      "placeholder": "What do you think of Text to Handwriting Converter?",
+      "value": "",
+      "text": "",
+      "ariaLabel": "Write a comment",
+      "options": null,
+      "visible": true
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "id": "",
+      "name": "",
+      "className": "prompt",
+      "value": "",
+      "text": "Say thanks",
+      "ariaLabel": null,
+      "options": null,
+      "visible": true
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "id": "",
+      "name": "",
+      "className": "prompt",
+      "value": "",
+      "text": "Suggest a feature",
+      "ariaLabel": null,
+      "options": null,
+      "visible": true
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "id": "",
+      "name": "",
+      "className": "prompt",
+      "value": "",
+      "text": "Report a problem",
+      "ariaLabel": null,
+      "options": null,
+      "visible": true
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "id": "load-more-comments",
+      "name": "",
+      "className": "load-more",
+      "value": "",
+      "text": "Show more comments\n463 more",
+      "ariaLabel": null,
+      "options": null,
+      "visible": true
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "id": "",
+      "name": "",
+      "className": "to-top",
+      "value": "",
+      "text": "",
+      "ariaLabel": null,
+      "options": null,
+      "visible": true
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "id": "bookmark-handwriting-to-font-converter",
+      "name": "",
+      "className": "tool-bookmark",
+      "value": "",
+      "text": "",
+      "ariaLabel": "Add Handwriting to Font Converter to favorites",
+      "options": null,
+      "visible": true
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "id": "bookmark-scanned-pdf-converter",
+      "name": "",
+      "className": "tool-bookmark",
+      "value": "",
+      "text": "",
+      "ariaLabel": "Add Scanned PDF Converter to favorites",
+      "options": null,
+      "visible": true
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "id": "bookmark-case-converter",
+      "name": "",
+      "className": "tool-bookmark",
+      "value": "",
+      "text": "",
+      "ariaLabel": "Add Case Converter to favorites",
+      "options": null,
+      "visible": true
+    }
+  ]
+}

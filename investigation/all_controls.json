@@ -1,0 +1,517 @@
+[
+  {
+    "tag": "INPUT",
+    "id": "",
+    "type": "text",
+    "className": "",
+    "min": "",
+    "max": "",
+    "step": "",
+    "value": "",
+    "innerText": "",
+    "label": null,
+    "parentText": ""
+  },
+  {
+    "tag": "BUTTON",
+    "id": "search-clear-button",
+    "type": "button",
+    "className": "clear-button",
+    "value": "",
+    "innerText": "",
+    "label": null,
+    "parentText": ""
+  },
+  {
+    "tag": "BUTTON",
+    "id": "sign-in-desktop",
+    "type": "button",
+    "className": "sign-in-button",
+    "value": "",
+    "innerText": "Sign in",
+    "label": null,
+    "parentText": "Sign in"
+  },
+  {
+    "tag": "BUTTON",
+    "id": "",
+    "type": "button",
+    "className": "sc-33cc82a-0 kBmvFA",
+    "value": "",
+    "innerText": "",
+    "label": null,
+    "parentText": ""
+  },
+  {
+    "tag": "BUTTON",
+    "id": "sign-in-mobile",
+    "type": "button",
+    "className": "sign-in-button",
+    "value": "",
+    "innerText": "Sign in",
+    "label": null,
+    "parentText": "Sign in"
+  },
+  {
+    "tag": "BUTTON",
+    "id": "",
+    "type": "button",
+    "className": "sc-4a6a17a3-1 jRmill button tertiary",
+    "value": "",
+    "innerText": "Share",
+    "label": null,
+    "parentText": "Share"
+  },
+  {
+    "tag": "BUTTON",
+    "id": "",
+    "type": "button",
+    "className": "sc-4a6a17a3-1 jRmill button tertiary",
+    "value": "",
+    "innerText": "",
+    "label": null,
+    "parentText": ""
+  },
+  {
+    "tag": "BUTTON",
+    "id": "",
+    "type": "button",
+    "className": "sc-4a6a17a3-1 jRmill button tertiary",
+    "value": "",
+    "innerText": "",
+    "label": null,
+    "parentText": ""
+  },
+  {
+    "tag": "BUTTON",
+    "id": "",
+    "type": "button",
+    "className": "active",
+    "value": "",
+    "innerText": "Free Text",
+    "label": null,
+    "parentText": "Free Text\nEditor\nUpload"
+  },
+  {
+    "tag": "BUTTON",
+    "id": "",
+    "type": "button",
+    "className": "",
+    "value": "",
+    "innerText": "Editor",
+    "label": null,
+    "parentText": "Free Text\nEditor\nUpload"
+  },
+  {
+    "tag": "BUTTON",
+    "id": "",
+    "type": "button",
+    "className": "",
+    "value": "",
+    "innerText": "Upload",
+    "label": null,
+    "parentText": "Free Text\nEditor\nUpload"
+  },
+  {
+    "tag": "BUTTON",
+    "id": "",
+    "type": "button",
+    "className": "reset-button",
+    "value": "",
+    "innerText": "Reset",
+    "label": null,
+    "parentText": "Free Text\nEditor\nUpload\nReset"
+  },
+  {
+    "tag": "INPUT",
+    "id": "",
+    "type": "file",
+    "className": "",
+    "min": "",
+    "max": "",
+    "step": "",
+    "value": "",
+    "innerText": "",
+    "label": null,
+    "parentText": "Free Text\nEditor\nUpload\nReset\nYour text\nStyle\nGloria Hallelujah, 16px, Dark Black, White Paper 1\nPag"
+  },
+  {
+    "tag": "TEXTAREA",
+    "id": "text",
+    "type": "textarea",
+    "className": "sc-98f36acc-0 eduIID",
+    "value": "The quick brown fox jumps over the lazy dog. 1234567890.\nThis is handwritten text on paper.",
+    "innerText": "",
+    "label": "Your text",
+    "parentText": "Your text"
+  },
+  {
+    "tag": "BUTTON",
+    "id": "",
+    "type": "button",
+    "className": "section-head",
+    "value": "",
+    "innerText": "Style\nGloria Hallelujah, 16px, Dark Black, White Paper 1",
+    "label": null,
+    "parentText": "Style\nGloria Hallelujah, 16px, Dark Black, White Paper 1"
+  },
+  {
+    "tag": "BUTTON",
+    "id": "",
+    "type": "button",
+    "className": "section-head",
+    "value": "",
+    "innerText": "Page layout\nMargins, spacing, header, page numbers",
+    "label": null,
+    "parentText": "Page layout\nMargins, spacing, header, page numbers\nName\nDate\nToday\nTitle\nMargins\nNarrow\nNormal\nWide\n"
+  },
+  {
+    "tag": "INPUT",
+    "id": "headerName",
+    "type": "text",
+    "className": "sc-de02ff99-1 dhfYKa",
+    "min": "",
+    "max": "",
+    "step": "",
+    "value": "",
+    "innerText": "",
+    "label": "Name",
+    "parentText": "Name"
+  },
+  {
+    "tag": "INPUT",
+    "id": "headerDate",
+    "type": "text",
+    "className": "sc-de02ff99-1 dhfYKa",
+    "min": "",
+    "max": "",
+    "step": "",
+    "value": "",
+    "innerText": "",
+    "label": "Date",
+    "parentText": "Date"
+  },
+  {
+    "tag": "BUTTON",
+    "id": "",
+    "type": "button",
+    "className": "today-button",
+    "value": "",
+    "innerText": "Today",
+    "label": null,
+    "parentText": "Date\nToday"
+  },
+  {
+    "tag": "INPUT",
+    "id": "headerTitle",
+    "type": "text",
+    "className": "sc-de02ff99-1 dhfYKa",
+    "min": "",
+    "max": "",
+    "step": "",
+    "value": "",
+    "innerText": "",
+    "label": "Title",
+    "parentText": "Title"
+  },
+  {
+    "tag": "BUTTON",
+    "id": "",
+    "type": "button",
+    "className": "",
+    "value": "",
+    "innerText": "Narrow",
+    "label": null,
+    "parentText": "Narrow\nNormal\nWide"
+  },
+  {
+    "tag": "BUTTON",
+    "id": "",
+    "type": "button",
+    "className": "active",
+    "value": "",
+    "innerText": "Normal",
+    "label": null,
+    "parentText": "Narrow\nNormal\nWide"
+  },
+  {
+    "tag": "BUTTON",
+    "id": "",
+    "type": "button",
+    "className": "",
+    "value": "",
+    "innerText": "Wide",
+    "label": null,
+    "parentText": "Narrow\nNormal\nWide"
+  },
+  {
+    "tag": "BUTTON",
+    "id": "",
+    "type": "button",
+    "className": "",
+    "value": "",
+    "innerText": "Tight",
+    "label": null,
+    "parentText": "Tight\nNormal\nLoose"
+  },
+  {
+    "tag": "BUTTON",
+    "id": "",
+    "type": "button",
+    "className": "active",
+    "value": "",
+    "innerText": "Normal",
+    "label": null,
+    "parentText": "Tight\nNormal\nLoose"
+  },
+  {
+    "tag": "BUTTON",
+    "id": "",
+    "type": "button",
+    "className": "",
+    "value": "",
+    "innerText": "Loose",
+    "label": null,
+    "parentText": "Tight\nNormal\nLoose"
+  },
+  {
+    "tag": "BUTTON",
+    "id": "",
+    "type": "button",
+    "className": "",
+    "value": "",
+    "innerText": "Tight",
+    "label": null,
+    "parentText": "Tight\nNormal\nWide"
+  },
+  {
+    "tag": "BUTTON",
+    "id": "",
+    "type": "button",
+    "className": "active",
+    "value": "",
+    "innerText": "Normal",
+    "label": null,
+    "parentText": "Tight\nNormal\nWide"
+  },
+  {
+    "tag": "BUTTON",
+    "id": "",
+    "type": "button",
+    "className": "",
+    "value": "",
+    "innerText": "Wide",
+    "label": null,
+    "parentText": "Tight\nNormal\nWide"
+  },
+  {
+    "tag": "BUTTON",
+    "id": "",
+    "type": "button",
+    "className": "quality-switch",
+    "value": "",
+    "innerText": "Red margin line",
+    "label": null,
+    "parentText": "Red margin line\nPage numbers"
+  },
+  {
+    "tag": "BUTTON",
+    "id": "",
+    "type": "button",
+    "className": "quality-switch",
+    "value": "",
+    "innerText": "Page numbers",
+    "label": null,
+    "parentText": "Red margin line\nPage numbers"
+  },
+  {
+    "tag": "BUTTON",
+    "id": "",
+    "type": "button",
+    "className": "section-head",
+    "value": "",
+    "innerText": "Realism\nNatural",
+    "label": null,
+    "parentText": "Realism\nNatural\n\nNo two words or letters come out quite alike, as when written by hand.\n\nOff\nSubtle\n"
+  },
+  {
+    "tag": "BUTTON",
+    "id": "",
+    "type": "button",
+    "className": "",
+    "value": "",
+    "innerText": "Off",
+    "label": null,
+    "parentText": "Off\nSubtle\nNatural\nMessy"
+  },
+  {
+    "tag": "BUTTON",
+    "id": "",
+    "type": "button",
+    "className": "",
+    "value": "",
+    "innerText": "Subtle",
+    "label": null,
+    "parentText": "Off\nSubtle\nNatural\nMessy"
+  },
+  {
+    "tag": "BUTTON",
+    "id": "",
+    "type": "button",
+    "className": "active",
+    "value": "",
+    "innerText": "Natural",
+    "label": null,
+    "parentText": "Off\nSubtle\nNatural\nMessy"
+  },
+  {
+    "tag": "BUTTON",
+    "id": "",
+    "type": "button",
+    "className": "",
+    "value": "",
+    "innerText": "Messy",
+    "label": null,
+    "parentText": "Off\nSubtle\nNatural\nMessy"
+  },
+  {
+    "tag": "BUTTON",
+    "id": "",
+    "type": "button",
+    "className": "realism-shuffle",
+    "value": "",
+    "innerText": "Shuffle",
+    "label": null,
+    "parentText": "An everyday hand\nShuffle"
+  },
+  {
+    "tag": "BUTTON",
+    "id": "",
+    "type": "button",
+    "className": "fullscreen-button",
+    "value": "",
+    "innerText": "",
+    "label": null,
+    "parentText": "The quick brown fox jumps over the lazy dog. 1234567890.\nThis is handwritten text on paper."
+  },
+  {
+    "tag": "BUTTON",
+    "id": "",
+    "type": "button",
+    "className": "sc-8cb8ac48-0 geCFJw select-button primary open",
+    "value": "",
+    "innerText": "Export Handwriting\nDownload Image\nDownload PDF\nMake It Look Scanned",
+    "label": null,
+    "parentText": "Export Handwriting\nDownload Image\nDownload PDF\nMake It Look Scanned"
+  },
+  {
+    "tag": "BUTTON",
+    "id": "",
+    "type": "button",
+    "className": "",
+    "value": "",
+    "innerText": "Link to it",
+    "label": null,
+    "parentText": "Found it useful? Link to it or cite it."
+  },
+  {
+    "tag": "BUTTON",
+    "id": "",
+    "type": "button",
+    "className": "",
+    "value": "",
+    "innerText": "cite it",
+    "label": null,
+    "parentText": "Found it useful? Link to it or cite it."
+  },
+  {
+    "tag": "TEXTAREA",
+    "id": "comment",
+    "type": "textarea",
+    "className": "",
+    "value": "",
+    "innerText": "",
+    "label": null,
+    "parentText": ""
+  },
+  {
+    "tag": "BUTTON",
+    "id": "",
+    "type": "button",
+    "className": "prompt",
+    "value": "",
+    "innerText": "Say thanks",
+    "label": null,
+    "parentText": "Say thanks\nSuggest a feature\nReport a problem\nSign in to comment"
+  },
+  {
+    "tag": "BUTTON",
+    "id": "",
+    "type": "button",
+    "className": "prompt",
+    "value": "",
+    "innerText": "Suggest a feature",
+    "label": null,
+    "parentText": "Say thanks\nSuggest a feature\nReport a problem\nSign in to comment"
+  },
+  {
+    "tag": "BUTTON",
+    "id": "",
+    "type": "button",
+    "className": "prompt",
+    "value": "",
+    "innerText": "Report a problem",
+    "label": null,
+    "parentText": "Say thanks\nSuggest a feature\nReport a problem\nSign in to comment"
+  },
+  {
+    "tag": "BUTTON",
+    "id": "load-more-comments",
+    "type": "button",
+    "className": "load-more",
+    "value": "",
+    "innerText": "Show more comments\n463 more",
+    "label": null,
+    "parentText": "Show more comments\n463 more"
+  },
+  {
+    "tag": "BUTTON",
+    "id": "",
+    "type": "button",
+    "className": "to-top",
+    "value": "",
+    "innerText": "",
+    "label": null,
+    "parentText": ""
+  },
+  {
+    "tag": "BUTTON",
+    "id": "bookmark-handwriting-to-font-converter",
+    "type": "button",
+    "className": "tool-bookmark",
+    "value": "",
+    "innerText": "",
+    "label": null,
+    "parentText": ""
+  },
+  {
+    "tag": "BUTTON",
+    "id": "bookmark-scanned-pdf-converter",
+    "type": "button",
+    "className": "tool-bookmark",
+    "value": "",
+    "innerText": "",
+    "label": null,
+    "parentText": ""
+  },
+  {
+    "tag": "BUTTON",
+    "id": "bookmark-case-converter",
+    "type": "button",
+    "className": "tool-bookmark",
+    "value": "",
+    "innerText": "",
+    "label": null,
+    "parentText": ""
+  }
+]

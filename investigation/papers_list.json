@@ -1,0 +1,130 @@
+[
+  {
+    "text": "Upload Custom Paper",
+    "backgroundThumb": "url(\"/assets/general/custom.svg\") center center / cover no-repeat"
+  },
+  {
+    "text": "No Paper",
+    "backgroundThumb": ""
+  },
+  {
+    "text": "White Paper 1",
+    "backgroundThumb": "url(\"/assets/tools/pages/text-to-handwriting-converter/paper-thumbs/white-paper-1.jpg\") center center / 600% auto no-repeat"
+  },
+  {
+    "text": "White Paper 2",
+    "backgroundThumb": "url(\"/assets/tools/pages/text-to-handwriting-converter/paper-thumbs/white-paper-2.jpg\") center center / 600% auto no-repeat"
+  },
+  {
+    "text": "White Paper 3",
+    "backgroundThumb": "url(\"/assets/tools/pages/text-to-handwriting-converter/paper-thumbs/white-paper-3.jpg\") center center / 600% auto no-repeat"
+  },
+  {
+    "text": "Blue Lined Paper",
+    "backgroundThumb": "url(\"/assets/tools/pages/text-to-handwriting-converter/paper-thumbs/blue-lined-paper.jpg\") center center / 600% auto no-repeat"
+  },
+  {
+    "text": "Black Lined Paper",
+    "backgroundThumb": "url(\"/assets/tools/pages/text-to-handwriting-converter/paper-thumbs/black-lined-paper.jpg\") center center / 600% auto no-repeat"
+  },
+  {
+    "text": "Gray Lined Paper",
+    "backgroundThumb": "url(\"/assets/tools/pages/text-to-handwriting-converter/paper-thumbs/gray-lined-paper.jpg\") center center / 600% auto no-repeat"
+  },
+  {
+    "text": "Square Lined Paper",
+    "backgroundThumb": "url(\"/assets/tools/pages/text-to-handwriting-converter/paper-thumbs/square-lined-paper.jpg\") center center / 600% auto no-repeat"
+  },
+  {
+    "text": "Notebook (Wide Ruled)",
+    "backgroundThumb": "linear-gradient(to right, transparent 5px, rgb(231, 137, 139) 5px, rgb(231, 137, 139) 6px, transparent 6px), repeating-linear-gradient(rgb(255, 255, 255) 0px, rgb(255, 255, 255) 3px, rgb(169, 193, 230) 3px, rgb(169, 193, 230) 4px), rgb(255, 255, 255)"
+  },
+  {
+    "text": "Notebook (College Ruled)",
+    "backgroundThumb": "linear-gradient(to right, transparent 5px, rgb(231, 137, 139) 5px, rgb(231, 137, 139) 6px, transparent 6px), repeating-linear-gradient(rgb(255, 255, 255) 0px, rgb(255, 255, 255) 3px, rgb(169, 193, 230) 3px, rgb(169, 193, 230) 4px), rgb(255, 255, 255)"
+  },
+  {
+    "text": "Legal Pad",
+    "backgroundThumb": "linear-gradient(to right, transparent 5px, rgb(224, 103, 107) 5px, rgb(224, 103, 107) 6px, transparent 6px), repeating-linear-gradient(rgb(253, 243, 167) 0px, rgb(253, 243, 167) 3px, rgb(147, 180, 221) 3px, rgb(147, 180, 221) 4px), rgb(253, 243, 167)"
+  },
+  {
+    "text": "Dotted Paper",
+    "backgroundThumb": "radial-gradient(circle, rgb(185, 191, 204) 0.8px, transparent 1px) 0px 0px / 4px 4px, rgb(255, 255, 255)"
+  },
+  {
+    "text": "Straw Paper 1",
+    "backgroundThumb": "url(\"/assets/tools/pages/text-to-handwriting-converter/paper-thumbs/straw-paper-1.jpg\") center center / contain no-repeat"
+  },
+  {
+    "text": "Straw Paper 2",
+    "backgroundThumb": "url(\"/assets/tools/pages/text-to-handwriting-converter/paper-thumbs/straw-paper-2.jpg\") center center / contain no-repeat"
+  },
+  {
+    "text": "Gift 1",
+    "backgroundThumb": "url(\"/assets/tools/pages/text-to-handwriting-converter/paper-thumbs/gift-1.jpg\") center center / contain no-repeat"
+  },
+  {
+    "text": "Gift 2",
+    "backgroundThumb": "url(\"/assets/tools/pages/text-to-handwriting-converter/paper-thumbs/gift-2.jpg\") center center / contain no-repeat"
+  },
+  {
+    "text": "Birthday 1",
+    "backgroundThumb": "url(\"/assets/tools/pages/text-to-handwriting-converter/paper-thumbs/birthday-1.jpg\") center center / contain no-repeat"
+  },
+  {
+    "text": "Birthday 2",
+    "backgroundThumb": "url(\"/assets/tools/pages/text-to-handwriting-converter/paper-thumbs/birthday-2.jpg\") center center / contain no-repeat"
+  },
+  {
+    "text": "Birthday 3",
+    "backgroundThumb": "url(\"/assets/tools/pages/text-to-handwriting-converter/paper-thumbs/birthday-3.jpg\") center center / contain no-repeat"
+  },
+  {
+    "text": "Love Letter 1",
+    "backgroundThumb": "url(\"/assets/tools/pages/text-to-handwriting-converter/paper-thumbs/love-letter-1.jpg\") center center / contain no-repeat"
+  },
+  {
+    "text": "Love Letter 2",
+    "backgroundThumb": "url(\"/assets/tools/pages/text-to-handwriting-converter/paper-thumbs/love-letter-2.jpg\") center center / contain no-repeat"
+  },
+  {
+    "text": "Love Letter 3",
+    "backgroundThumb": "url(\"/assets/tools/pages/text-to-handwriting-converter/paper-thumbs/love-letter-3.jpg\") center center / contain no-repeat"
+  },
+  {
+    "text": "Love Letter 4",
+    "backgroundThumb": "url(\"/assets/tools/pages/text-to-handwriting-converter/paper-thumbs/love-letter-4.jpg\") center center / contain no-repeat"
+  },
+  {
+    "text": "Love Letter 5",
+    "backgroundThumb": "url(\"/assets/tools/pages/text-to-handwriting-converter/paper-thumbs/love-letter-5.jpg\") center center / contain no-repeat"
+  },
+  {
+    "text": "Love Letter 6",
+    "backgroundThumb": "url(\"/assets/tools/pages/text-to-handwriting-converter/paper-thumbs/love-letter-6.jpg\") center center / contain no-repeat"
+  },
+  {
+    "text": "Love Letter 7",
+    "backgroundThumb": "url(\"/assets/tools/pages/text-to-handwriting-converter/paper-thumbs/love-letter-7.jpg\") center center / contain no-repeat"
+  },
+  {
+    "text": "Love Letter 8",
+    "backgroundThumb": "url(\"/assets/tools/pages/text-to-handwriting-converter/paper-thumbs/love-letter-8.jpg\") center center / contain no-repeat"
+  },
+  {
+    "text": "Love Letter 9",
+    "backgroundThumb": "url(\"/assets/tools/pages/text-to-handwriting-converter/paper-thumbs/love-letter-9.jpg\") center center / contain no-repeat"
+  },
+  {
+    "text": "Christmas 1",
+    "backgroundThumb": "url(\"/assets/tools/pages/text-to-handwriting-converter/paper-thumbs/christmas-1.jpg\") center center / contain no-repeat"
+  },
+  {
+    "text": "Christmas 2",
+    "backgroundThumb": "url(\"/assets/tools/pages/text-to-handwriting-converter/paper-thumbs/christmas-2.jpg\") center center / contain no-repeat"
+  },
+  {
+    "text": "Christmas 3",
+    "backgroundThumb": "url(\"/assets/tools/pages/text-to-handwriting-converter/paper-thumbs/christmas-3.jpg\") center center / contain no-repeat"
+  }
+]

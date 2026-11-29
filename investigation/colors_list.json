@@ -1,0 +1,30 @@
+[
+  {
+    "text": "Custom Color",
+    "color": "url(\"/assets/general/custom.svg\") center center / cover no-repeat"
+  },
+  {
+    "text": "Dark Black",
+    "color": "rgb(0, 0, 0)"
+  },
+  {
+    "text": "Light Black",
+    "color": "rgb(38, 39, 75)"
+  },
+  {
+    "text": "Dark Blue",
+    "color": "rgb(0, 15, 85)"
+  },
+  {
+    "text": "Light Blue",
+    "color": "rgb(1, 27, 150)"
+  },
+  {
+    "text": "Dark Red",
+    "color": "rgb(140, 14, 25)"
+  },
+  {
+    "text": "Light Red",
+    "color": "rgb(187, 20, 34)"
+  }
+]

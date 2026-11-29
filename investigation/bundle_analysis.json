@@ -1,0 +1,65 @@
+{
+  "Download Image": [
+    "as Single PDF\",icon:\"bx-layer\",onClick:tr}]:[]).concat([{title:Ve?\"Download Current Page as Image\":\"Download Image\",icon:\"bx-image\",onClick:Xt},{title:Ve?\"Download Current Page as PDF\":\"Download PDF\",icon:\"bx-file\",onClick:er},{title:\"Make It Look Scanned\",icon:\"bx-scan\",onClick:rr}]),menuPosition:\"center\",isLoading:En||Hn||On,disabled:ot,children:\"Export Handwr"
+  ],
+  "Download PDF": [
+    "ge as Image\":\"Download Image\",icon:\"bx-image\",onClick:Xt},{title:Ve?\"Download Current Page as PDF\":\"Download PDF\",icon:\"bx-file\",onClick:er},{title:\"Make It Look Scanned\",icon:\"bx-scan\",onClick:rr}]),menuPosition:\"center\",isLoading:En||Hn||On,disabled:ot,children:\"Export Handwriting\"})})]}))})]}),!1===Nt&&(0,p.jsx)(L.Z,{className:\"tool-mid\",slot:\"1979627396\",c"
+  ],
+  "Make It Look Scanned": [
+    " Each is an A4 page you can print, and you can preview it before downloading.\"},{type:\"h3\",content:\"Make It Look Scanned\"},{type:\"p\",content:'For a page that looks like it went through a scanner, choose \"Make It Look Scanned\" in the Export menu. Every page is sent to the <a href=\"/tools/scanned-pdf-converter\" title=\"Scanned PDF Converter\">Scanned PDF Converter</a>, wh",
+    "een to read them up close.\",'Export the page as an image or a PDF, all pages as one PDF, or choose \"Make It Look Scanned\" to turn them into a scanned document.']},{type:\"h2\",content:\"Frequently asked questions\"},{type:\"h3\",content:\"Is this an AI handwriting generator?\"},{type:\"p\",content:\"No. It writes your text with real handwriting fonts and adds natural variation t",
+    "prints.\"},{type:\"h3\",content:\"Can I make the output look scanned?\"},{type:\"p\",content:'Yes. Choose \"Make It Look Scanned\" in the Export menu and the pages open in the <a href=\"/tools/scanned-pdf-converter\" title=\"Scanned PDF Converter\">Scanned PDF Converter</a>, which adds the tilt, grain and shadow of a real scanner.'},{type:\"h3\",content:\"Can I use my own paper?\"},{t",
+    "lick:Xt},{title:Ve?\"Download Current Page as PDF\":\"Download PDF\",icon:\"bx-file\",onClick:er},{title:\"Make It Look Scanned\",icon:\"bx-scan\",onClick:rr}]),menuPosition:\"center\",isLoading:En||Hn||On,disabled:ot,children:\"Export Handwriting\"})})]}))})]}),!1===Nt&&(0,p.jsx)(L.Z,{className:\"tool-mid\",slot:\"1979627396\",currentPath:pn.asPath}),Xr&&(0,p.jsx)(ct,{pages:eo,initial"
+  ],
+  "--gap": [
+    "(u,\"px;--lg:\").concat(c,'\">').concat(En(n),\"</span>\")})).join(\"\")),r)return'<span class=\"hw\" style=\"--gap:'.concat(l,'px\">').concat(c,\"</span>\");var d=Hn((Math.sin(.45*e+s)*kn+Sn(t,e,1)*jn)*i),p=Hn(Sn(t,e,2)*yn*a),h=Hn(1-Ln(t,e,4)*An*Math.min(a,1.4));return'<span class=\"hw\" style=\"--gap:'.concat(l,\"px;--l:\").concat(d,\"px;--t:\").concat(p,\"deg;--ink:\").co",
+    "n them. */\\n          .hw {\\n            display: inline-block;\\n            margin-inline-end: var(--gap, 0);\\n            transform: translateY(var(--l, 0)) rotate(var(--t, 0));\\n            transform-origin: 50% 70%;\\n            /* Lighter ink by mixing the colour, not by opacity: an opacity below 1 made every\\n               word a separate layer t"
+  ],
+  "--ink": [
+    ",1.4));return'<span class=\"hw\" style=\"--gap:'.concat(l,\"px;--l:\").concat(d,\"px;--t:\").concat(p,\"deg;--ink:\").concat(h,'\">').concat(c,\"</span>\")};return function(n,e,t){return n?function(n,e,t){var r=\"\".concat(t?\"m\":\"s\").concat(e,\" \").concat(n),o=l.get(r);return void 0===o&&(l.size>5e4&&l.clear(),o=u(n,e,t),l.set(r,o)),o}(n,e,t):n}},Fn=t(92403),Gn=functi",
+    "which slowed zooming and scrolling. */\\n            color: color-mix(in srgb, currentColor calc(var(--ink, 1) * 100%), transparent);\\n          }\\n          .hl {\\n            display: inline-block;\\n            transform: translateY(var(--ll, 0)) rotate(var(--lt, 0)) scale(var(--lg, 1));\\n            transform-origin: 50% 75%;\\n          }\\n        }\\n"
+  ],
+  "--lt": [
+    "var l=Hn(Sn(t,s,5)*Nn*a),u=Hn(Sn(t,s,6)*Cn*i),c=Hn(1+Sn(t,s,7)*In*a);return'<span class=\"hl\" style=\"--lt:'.concat(l,\"deg;--ll:\").concat(u,\"px;--lg:\").concat(c,'\">').concat(En(n),\"</span>\")})).join(\"\")),r)return'<span class=\"hw\" style=\"--gap:'.concat(l,'px\">').concat(c,\"</span>\");var d=Hn((Math.sin(.45*e+s)*kn+Sn(t,e,1)*jn)*i),p=Hn(Sn(t,e,2)*yn*a),h=Hn(",
+    "l {\\n            display: inline-block;\\n            transform: translateY(var(--ll, 0)) rotate(var(--lt, 0)) scale(var(--lg, 1));\\n            transform-origin: 50% 75%;\\n          }\\n        }\\n      }\\n    }\\n  }\\n\"]);return Te=function(){return n},n}function Le(){var n=(0,Qn.Z)([\"\\n  /* Close under the sheet, since what it says is about the sheet. "
+  ],
+  "--scale": [
+    "d and letter on it. */\\n    &.is-scaled {\\n      position: relative;\\n      width: calc(\",\"px * var(--scale, 1));\\n      height: calc(\",\"px * var(--scale, 1));\\n      overflow: hidden;\\n      .result-scaler {\\n        position: absolute;\\n        top: 0;\\n        left: 0;\\n        transform: scale(var(--scale, 1));\\n        transform-origin: top left;\\n  ",
+    ",Math.abs(e)>=50&&D(e<0?1:-1)}}:void 0,children:S&&N>0&&(0,p.jsx)($e,(0,s.Z)((0,i.Z)({},l),{style:{\"--scale\":N},$viewer:!0,children:(0,p.jsx)(\"div\",{className:1!==N?\"result-wrapper is-scaled\":\"result-wrapper\",children:(0,p.jsx)(\"div\",{className:\"result-scaler\",children:(0,p.jsxs)(\"div\",{className:\"result\",children:[r&&(0,p.jsx)(\"div\",{className:\"paper\",ch",
+    "sx)(\"div\",{className:\"workspace-sheet\",children:(0,p.jsxs)($e,(0,s.Z)((0,i.Z)({ref:yn},Kr),{style:{\"--scale\":lt},children:[(0,p.jsx)(\"div\",{className:\"sheet-bed\",ref:dt,children:(0,p.jsxs)(\"div\",{className:\"sheet-frame\",children:[(0,p.jsx)(\"div\",{className:1!==lt?\"result-wrapper is-scaled\":\"result-wrapper\",children:(0,p.jsx)(\"div\",{className:\"result-scale"
+  ],
+  "jspdf": [
+    "romise.all([t.e(67847),t.e(93778),t.e(71002)]).then(t.bind(t,91819))];case 1:return n=e.sent(),[2,n.jsPDF]}}))})))]}))}));return function(e){return n.apply(this,arguments)}}();e.Z=i},81119:function(n,e,t){\"use strict\";var r=t(47568),o=t(70655),a=t(92403),i=function(){var n=(0,r.Z)((function(n){return(0,o.__generator)(this,(function(e){return[2,(0,a.Z)(n"
+  ],
+  "html2canvas": [],
+  "toDataURL": [],
+  "createObjectURL": [],
+  "html-to-image": [],
+  "dom-to-image": [],
+  "scanner": [
+    "h3\",content:\"Make It Look Scanned\"},{type:\"p\",content:'For a page that looks like it went through a scanner, choose \"Make It Look Scanned\" in the Export menu. Every page is sent to the <a href=\"/tools/scanned-pdf-converter\" title=\"Scanned PDF Converter\">Scanned PDF Converter</a>, where the tilt, grain, shadow and paper of a real scan are added, without do",
+    "=\"Scanned PDF Converter\">Scanned PDF Converter</a>, which adds the tilt, grain and shadow of a real scanner.'},{type:\"h3\",content:\"Can I use my own paper?\"},{type:\"p\",content:'Yes. Choose \"Upload Custom Paper\" and the text is written onto your own photo or scan of paper instead of the built-in sheets.'},{type:\"h3\",content:\"Do I lose my work if I close the"
+  ],
+  "realism": [
+    "at every word sits perfectly on the line and every letter is an exact copy of the last. The <strong>Realism</strong> setting takes that away: each word is turned and lifted a little, the line wanders slightly, the gaps between words differ, the ink is not quite even, many letters are drawn at their own small angle and size, and the whole block of writing ",
+    "our hand sits at the top of the font list and behaves like any other one: the same papers, inks and realism, the same automatic splitting into pages, and the same JPG and PDF export.'},{type:\"img\",src:\"/assets/tools/pages/text-to-handwriting-converter/draw-your-own-handwriting.jpg\",alt:\"Drawing your own alphabet to build a handwriting font\"},{type:\"p\",con",
+    "me, the date and a title, page numbers, a margin line, and the margins and spacing you want.\",\"Open Realism to choose how natural the writing looks, and press Shuffle for another version.\",\"Check the pages in the preview, or in full screen to read them up close.\",'Export the page as an image or a PDF, all pages as one PDF, or choose \"Make It Look Scanned\"",
+    " in your browser.\"},{type:\"h3\",content:\"Will it pass as real handwriting?\"},{type:\"p\",content:\"With Realism on and a notebook paper, a page looks convincingly handwritten at a glance, and a short note holds up better than a long essay. It is still a font underneath, so someone who studies a long passage closely may spot letters that repeat. If a teacher a",
+    "Greek and Hebrew can all be drawn. Your strokes become a real font that works with every paper, the realism settings and the export, stays in your browser, and can be downloaded as an OTF file.'},{type:\"h3\",content:\"What can I download?\"},{type:\"p\",content:\"A page as a JPG image or a PDF, or every page together as one PDF. High quality export, on by defau"
+  ],
+  "margin": [
+    "ght: 25px;\\n  font-size: 12px;\\n  color: \",\";\\n  display: flex;\\n  align-items: center;\\n  i {\\n    margin: 0 4px;\\n    cursor: pointer;\\n  }\\n\"]);return w=function(){return n},n}function y(){var n=(0,g.Z)([\"\\n  width: 100%;\\n  height: 56px;\\n  background: \",\";\\n  color: \",\";\\n  border: 1px solid \",\";\\n  border-radius: 8px;\\n  padding: 16px 16px 0 48px;\\",
+    " 0 16px;\\n      .select-button-text {\\n        font-size: 14px;\\n        font-weight: 500;\\n        margin: 0 2px 0 4px;\\n      }\\n      .select-button-icon {\\n        font-size: 16px;\\n      }\\n    }\\n  }\\n  .select-button-content {\\n    width: 100%;\\n    height: 100%;\\n    padding: 0 24px;\\n    display: flex;\\n    align-items: center;\\n    justify-cont",
+    "ts: none;\\n    }\\n    .select-button-text {\\n      font-size: 16px;\\n      font-weight: 700;\\n      margin: 0 2px 0 6px;\\n    }\\n    .select-button-icon {\\n      font-size: 18px;\\n      margin-left: 2px;\\n      transition: 0.25s;\\n      &.open {\\n        transform: rotate(90deg);\\n      }\\n    }\\n  }\\n  .menu {\\n    position: absolute;\\n    top: calc(100",
+    "      }\\n      &:hover {\\n        background-color: \",\";\\n      }\\n      .menu-item-icon {\\n        margin-right: 12px;\\n        font-size: 18px;\\n      }\\n    }\\n  }\\n  &.primary {\\n    background-color: \",\";\\n    color: \",\";\\n  }\\n  &.secondary {\\n    background-color: \",\";\\n    border: 1px solid \",\";\\n    color: \",\";\\n  }\\n  &.tertiary {\\n    backgrou",
+    "(){return n},n}function d(){var n=(0,r.Z)([\"\\n  display: block;\\n  width: 100%;\\n  height: 56px;\\n  margin: 0;\\n  /* 56 - 26 - 6 - 2 (borders) leaves 22px, a full line: with 8px at the bottom the line box\\n     was 20px and overflow cut the descenders of g, y and p. */\\n  padding: 26px 40px 6px 16px;\\n  border: 1px solid \",\";\\n  border-radius: 8px;\\n  ba"
+  ],
+  "paper-lines": [
+    "exture, multiplied in so a coloured pad keeps\\n         the grain of the paper under it. */\\n      .paper-lines {\\n        \",\"\\n        z-index: 1;\\n        mix-blend-mode: multiply;\\n        pointer-events: none;\\n      }\\n      .margin-line {\\n        position: absolute;\\n        top: 0;\\n        bottom: 0;\\n        width: 1.5px;\\n        background: rgba(2",
+    ":\"paper\",children:(0,p.jsx)(B.Z,{src:r,alt:\"Paper\",hideLoader:!0})}),d&&(0,p.jsx)(\"div\",{className:\"paper-lines\",style:d}),f&&(0,p.jsx)(\"div\",{className:\"margin-line\",style:f}),(0,p.jsx)(\"div\",{className:\"text-wrapper\",dir:o,style:u,children:(0,p.jsx)(\"div\",{className:a?\"text editor\":\"text main\",dir:a?o:void 0,dangerouslySetInnerHTML:{__html:e[I]}})}),g&&(0,p",
+    ",{src:\"custom-paper\"===oe.paper?ne:Ft,alt:\"Paper\",hideLoader:!0})}),Ar&&(0,p.jsx)(\"div\",{className:\"paper-lines\",style:Ar}),Nr&&(0,p.jsx)(\"div\",{className:\"margin-line\",style:Nr}),(0,p.jsx)(\"div\",{className:\"text-wrapper\",dir:wr,style:gr,children:Pe?(0,p.jsxs)(p.Fragment,{children:[(0,p.jsx)(\"div\",{ref:jn,className:\"text main\",dangerouslySetInnerHTML:{__html:"
+  ],
+  "draw it once": [
+    "ext\",children:[(0,p.jsx)(\"b\",{children:\"Your handwriting\"}),(0,p.jsx)(\"span\",{children:g?\"Edit it\":\"Draw it once\"})]})]})]})}),(0,p.jsx)(M.xu,{width:.3333333333333333,px:yt,mb:4,children:(0,p.jsx)(D.Z,(0,s.Z)((0,i.Z)({className:\"font\",label:\"Size\",options:it.J7},ie({name:\"size\"})),{onChange:ge.size,disabled:sr}))}),(0,p.jsx)(M.xu,{width:.6666666666666666,px:yt"
+  ]
+}
